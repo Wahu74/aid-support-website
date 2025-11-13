@@ -1,0 +1,108 @@
+/* Purple and Black Theme */
+:root {
+    --primary-purple: #6a0dad;
+    --dark-purple: #4b0082;
+    --light-purple: #8a2be2;
+    --black: #000000;
+    --dark-gray: #1a1a1a;
+    --light-gray: #333333;
+    --white: #ffffff;
+}
+
+body {
+    background: linear-gradient(135deg, var(--black) 0%, var(--dark-gray) 100%);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+/* Navbar Styling */
+.navbar-purple {
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--dark-purple) 100%) !important;
+    border-bottom: 2px solid var(--light-purple);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--white) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--light-purple) !important;
+}
+
+/* Card Styling */
+.card-purple {
+    background: var(--dark-gray);
+    border: 1px solid var(--primary-purple);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(106, 13, 173, 0.3);
+}
+
+.card-header-purple {
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--dark-purple) 100%);
+    border-bottom: 1px solid var(--light-purple);
+    color: var(--white);
+}
+
+/* Button Styling */
+.btn-purple {
+    background: linear-gradient(135deg, var(--primary-purple) 0%, var(--dark-purple) 100%);
+    border: none;
+    color: var(--white);
+    transition: all 0.3s ease;
+}
+
+.btn-purple:hover {
+    background: linear-gradient(135deg, var(--light-purple) 0%, var(--primary-purple) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(106, 13, 173, 0.4);
+    color: var(--white);
+}
+
+/* Badge Styling */
+.badge-purple {
+    background-color: var(--primary-purple);
+    color: var(--white);
+}
+
+/* Form Styling */
+.form-control {
+    background-color: var(--light-gray);
+    border: 1px solid var(--primary-purple);
+    color: var(--white);
+}
+
+.form-control:focus {
+    background-color: var(--light-gray);
+    border-color: var(--light-purple);
+    color: var(--white);
+    box-shadow: 0 0 0 0.2rem rgba(106, 13, 173, 0.25);
+}
+
+.form-label {
+    color: var(--white);
+    font-weight: 500;
+}
+
+/* Footer Styling */
+.footer-purple {
+    background: linear-gradient(135deg, var(--dark-purple) 0%, var(--black) 100%);
+    border-top: 2px solid var(--primary-purple);
+    color: var(--white);
+}
+
+/* Alert Styling */
+.alert-info {
+    background-color: rgba(106, 13, 173, 0.2);
+    border-color: var(--primary-purple);
+    color: var(--white);
+}
+
+/* Text Colors */
+.text-muted {
+    color: #b0b0b0 !important;
+}
+
+.text-primary {
+    color: var(--light-purple) !important;
+}
